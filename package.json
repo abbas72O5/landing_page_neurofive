@@ -3,6 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "homepage": "https://abbas72O5.github.io/landing_page_neurofive/",
   "scripts": {
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist",
